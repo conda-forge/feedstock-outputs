@@ -212,3 +212,5 @@ vc:
 - vs2026*
 albumentationsx:
 - albumentationsx-*
+newton:
+- newton-*
