@@ -214,3 +214,5 @@ albumentationsx:
 - albumentationsx-*
 newton:
 - newton-*
+rust:
+- rust-std-*
