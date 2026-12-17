@@ -220,3 +220,4 @@ dotnet:
 - dotnet-runtime-[0-9][0-9]
 - dotnet-aspnetcore-[0-9][0-9]
 - dotnet-sdk-[0-9][0-9]
+- dotnet-desktop-[0-9][0-9]
