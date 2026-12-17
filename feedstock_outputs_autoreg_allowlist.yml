@@ -216,3 +216,5 @@ newton:
 - newton-*
 rust:
 - rust-std-*
+dotnet:
+- dotnet-runtime-[0-9][0-9]
